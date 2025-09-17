@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python caches and tooling
+*.egg-info/
+.eggs/
+.python-version
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+
+# Logs & temp
+*.log
+*.tmp
+*.cache
+
+# Data/model artifacts (adjust as needed)
+checkpoints/
+models/
